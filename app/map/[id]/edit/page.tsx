@@ -55,9 +55,12 @@ export default function EditMapPage() {
     );
   }
 
+  if (sampleMap) return <main className="map-page"><MapHeader map={sampleMap}/><p>Fork this template to create your own editable roadmap.</p></main>;
+
   return (
     <main className="map-page">
       <MapHeader
+        map={map}
         title={map.title}
         category={map.category}
         mapId={map.id}
